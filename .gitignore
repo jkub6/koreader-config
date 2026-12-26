@@ -1,3 +1,10 @@
 .direnv/
 result
 result-*
+*.epub
+koreader/data/dict/The Cambridge Dictionary of Philosophy/
+tools/cambridge-philosophy-stardict/dist/
+tools/cambridge-philosophy-stardict/build/
+**/__pycache__/
+*.pyc
+.pytest_cache/
